@@ -1,6 +1,117 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-11-29",
+   "date": "2026-11-29",
+   "files": {
+    "en": {
+     "file": "briefing-2026-11-29.en.m4a",
+     "seconds": 139,
+     "size": 1016827,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-11-29.fr.m4a",
+     "seconds": 154,
+     "size": 1057676,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-11-29.es.m4a",
+     "seconds": 152,
+     "size": 1091838,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-11-29.pt.m4a",
+     "seconds": 160,
+     "size": 1107262,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-11-29.zh.m4a",
+     "seconds": 155,
+     "size": 1110027,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "zu": {
+     "file": "briefing-2026-11-29.zu.m4a",
+     "seconds": 190,
+     "size": 1377970,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "sw": {
+     "file": "briefing-2026-11-29.sw.m4a",
+     "seconds": 146,
+     "size": 1032643,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "ar": {
+     "file": "briefing-2026-11-29.ar.m4a",
+     "seconds": 169,
+     "size": 1178894,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    },
+    "af": {
+     "file": "briefing-2026-11-29.af.m4a",
+     "seconds": 135,
+     "size": 964115,
+     "lead": "Malta survey finds 91.5% of students use AI weekly in their coursework",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-11-29.en-luke.m4a",
+      "seconds": 125,
+      "size": 885518,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-11-29.fr-henri.m4a",
+      "seconds": 142,
+      "size": 1027628,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-11-29.fr-vivienne.m4a",
+      "seconds": 140,
+      "size": 1019903,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-11-29.fr-remy.m4a",
+      "seconds": 143,
+      "size": 1042933,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-11-29.fr-sylvie.m4a",
+      "seconds": 144,
+      "size": 1047564,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-11-29.fr-gerard.m4a",
+      "seconds": 147,
+      "size": 1058250,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-11-28",
    "date": "2026-11-28",
    "files": {
@@ -4703,54 +4814,6 @@
      "size": 1140044,
      "lead": "Telkom Foundation, BCX and Alibaba Cloud partner with Wits to give students AI-powered coding tools",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-09-25",
-   "date": "2026-09-25",
-   "files": {
-    "en": {
-     "file": "briefing-2026-09-25.en.m4a",
-     "seconds": 189,
-     "size": 1107598,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-09-25.fr.m4a",
-     "seconds": 174,
-     "size": 997306,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-09-25.es.m4a",
-     "seconds": 171,
-     "size": 974096,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-09-25.pt.m4a",
-     "seconds": 180,
-     "size": 1038687,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-09-25.zh.m4a",
-     "seconds": 172,
-     "size": 1054280,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-09-25.zu.m4a",
-     "seconds": 214,
-     "size": 1223178,
-     "lead": "African universities can drive talent development at scale, Mastercard Foundation tells Accra convening",
-     "n": 4
     }
    }
   }

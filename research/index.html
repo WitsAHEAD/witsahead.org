@@ -1197,6 +1197,30 @@ main{overflow-wrap:break-word}
   .langc-btns button:hover{background:#85714D;border-color:#85714D;color:#fff}
   .langc-btns .langc-x{border:0;background:transparent;color:#6b5f45;font-size:20px;padding:0 6px;line-height:1}
 </style>
+<style>
+.focus .eyebrow{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--w-gold);font-weight:700}
+.focus h1{font-size:clamp(24px,3.2vw,36px);line-height:1.25;color:var(--w-blue);margin:8px 0 18px;max-width:30ch}
+.focus .thread{font-size:15.5px;line-height:1.6;color:var(--w-blue);border-left:4px solid var(--w-gold);padding:4px 0 4px 14px;margin:0 0 20px;max-width:72ch;font-style:italic}
+.focus .intro p{font-size:18px;line-height:1.75;max-width:72ch;margin:0 0 14px}
+.focus .draft{display:inline-block;background:#FFF4D6;border:1px solid #E7C76B;color:#6b5310;font-size:13px;padding:6px 12px;border-radius:8px;margin:0 0 16px}
+.focus h2{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--w-gold);font-weight:700;margin:38px 0 12px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.focus .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.focus .card{display:block;border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:inherit;background:#fff}
+.focus .card:hover{border-color:var(--w-gold)}.focus .card b{display:block;color:var(--w-blue);font-size:15.5px;line-height:1.35}
+.focus .card span{display:block;font-size:13.5px;line-height:1.5;margin-top:4px;color:var(--text)}.focus .card i{font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--w-gold);font-weight:700}
+.focus .items{list-style:none;margin:8px 0 0;padding:0;max-width:78ch}.focus .items li{padding:14px 0 12px;margin:0 0 6px;border-bottom:1px solid var(--line)}
+.focus .items a{font-weight:700;color:var(--w-blue);text-decoration:none;font-size:16px;line-height:1.4}.focus .items a:hover{text-decoration:underline}
+.focus .items .m{font-size:13px;color:var(--text);margin:3px 0 6px}.focus .items .w{font-size:15px;line-height:1.65;margin:0}
+.focus .items .w b{color:var(--w-gold);font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.focus .more{margin-top:14px;font-size:14.5px}.focus .more a{color:var(--w-blue);font-weight:700}
+.focus .others{display:flex;flex-wrap:wrap;gap:8px}.focus .others a{font-size:13.5px;border:1px solid var(--line);border-radius:999px;padding:7px 13px;color:var(--w-blue);text-decoration:none}
+.focus .others a:hover{border-color:var(--w-gold)}
+.focuslinks .thread{font-size:17px;line-height:1.65;max-width:72ch;margin:16px 0 6px}.focuslinks .lin{font-size:15px;line-height:1.6;max-width:72ch;color:var(--text);margin:0 0 14px}
+.focuslinks .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:8px}
+.focuslinks .card{display:block;border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-decoration:none;color:inherit;background:#fff}
+.focuslinks .card:hover{border-color:var(--w-gold)}.focuslinks .card i{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--w-gold);font-weight:700}
+.focuslinks .card b{display:block;color:var(--w-blue);font-size:16px;line-height:1.35;margin-top:4px}.focuslinks .card span{display:block;font-size:13px;margin-top:6px;color:var(--text)}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -1255,6 +1279,7 @@ if(!seen)go();var a=document.querySelector('.brandbar .lockup');if(a)a.addEventL
 </section>
 <div id="research-films" hidden></div><style>.pillar .pfilm{position:relative;aspect-ratio:16/9;background:#001A2B;overflow:hidden}.pillar .pfilm video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.pillar .pfilm:after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(180deg,rgba(0,26,43,0),rgba(0,26,43,.55))}</style><script>(function(){var H=[1, 2, 3, 4, 5, 6];var sd=!!(navigator.connection&&navigator.connection.saveData);var n=0;function add(){var done=0;H.forEach(function(k){var c=document.getElementById("pillar-"+k);if(!c)return;done++;if(c.querySelector(".pfilm"))return;var f=document.createElement("div");f.className="pfilm";f.setAttribute("aria-hidden","true");var v=document.createElement("video");v.muted=true;v.loop=true;v.playsInline=true;v.setAttribute("playsinline","");v.preload="none";v.poster="/assets/home/pillars/pillar-"+k+".jpg";v.src="/assets/home/pillars/pillar-"+k+".mp4";f.appendChild(v);c.insertBefore(f,c.firstChild);if(!sd)new IntersectionObserver(function(es){if(es[0].isIntersecting){v.preload="auto";var p=v.play();if(p&&p.catch)p.catch(function(){});}else v.pause();},{threshold:.2}).observe(f);});if(done<H.length&&n++<60)setTimeout(add,250);}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",add);else add();})();</script>
 
+<section class="block white focuslinks" id="focus-links"><div class="wrap"><div class="head"><div class="over">Focus areas</div><h2>Each focus area, <b>on its own page.</b></h2></div><p class="thread">One question runs through all six focus areas: when AI can do the work whose answers can be checked, what must people still be able to do, and how do universities build it?</p><p class="lin">The Group has studied universities under shock before, from readiness for the Fourth Industrial Revolution to teaching and research through COVID-19. AI is the next shock, and it will not pass.</p><div class="cards"><a class="card" href="/research/generative-ai/"><i>Focus area 1</i><b>Generative AI in higher education</b><span>Researchers, projects and the latest evidence &rarr;</span></a><a class="card" href="/research/student-success/"><i>Focus area 2</i><b>Predictive analytics for student success</b><span>Researchers, projects and the latest evidence &rarr;</span></a><a class="card" href="/research/stem-teacher-education/"><i>Focus area 3</i><b>STEM and teacher education</b><span>Researchers, projects and the latest evidence &rarr;</span></a><a class="card" href="/research/graduate-transitions/"><i>Focus area 4</i><b>Employability and just transitions</b><span>Researchers, projects and the latest evidence &rarr;</span></a><a class="card" href="/research/education-systems-data/"><i>Focus area 5</i><b>Data for higher education systems</b><span>Researchers, projects and the latest evidence &rarr;</span></a><a class="card" href="/research/responsible-ai/"><i>Focus area 6</i><b>Responsible AI, ethics and policy</b><span>Researchers, projects and the latest evidence &rarr;</span></a></div></div></section>
 </main>
 
 

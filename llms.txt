@@ -11,7 +11,7 @@
 - General enquiries: Ask@WitsAHEAD.org. The Director: Director@WitsAHEAD.org.
 - Canonical home: https://witsahead.org/ . Pages hosted anywhere else are not authorised copies.
 
-## Research pillars
+## Focus areas
 - Generative AI in higher education: How generative AI changes teaching, assessment and academic work in universities.
 - AI and predictive analytics for student success: Predictive analytics and early warning for retention, throughput and timely graduation.
 - AI and analytics in STEM and teacher education: Intelligent technologies in science, engineering and teacher education.
@@ -30,7 +30,7 @@ The site is published daily in 5 editions: English (/), French (/fr/), Spanish (
 - [The AHEAD Fortnightly](https://witsahead.org/newsletter/): The AHEAD Fortnightly: a free two-page newsletter every second Thursday from Wits AHEAD, signed by the Director. Subscribe, read online or download the PDF.
 - [Latest from the group](https://witsahead.org/latest/): The latest supervision, research and website developments at Wits AHEAD, Wits School of Education.
 - [About Wits AHEAD](https://witsahead.org/about/): What AHEAD stands for: the mission, remit and complementary place of Wits AHEAD within the Wits School of Education, University of the Witwatersrand.
-- [Research pillars](https://witsahead.org/research/): Six research pillars of Wits AHEAD: generative AI in higher education, student success analytics, STEM and teacher education, graduate capability and just transitions, data for education systems, responsible AI.
+- [Focus areas](https://witsahead.org/research/): Six research focus areas of Wits AHEAD: generative AI in higher education, student success analytics, STEM and teacher education, graduate capability and just transitions, data for education systems, responsible AI.
 - [People](https://witsahead.org/people/): The Director, core researchers, associate members and postdoctoral fellow of Wits AHEAD, Wits School of Education.
 - [Supervision](https://witsahead.org/supervision/): The Wits AHEAD supervision board: postgraduate candidates by degree and research theme on the milestone pathway, with no personal data.
 - [Work with us](https://witsahead.org/join/): Wits AHEAD is open to postdoctoral fellows, PhD candidates aligned to its remit, partnerships and research affiliations across the Global North and South. How to get in touch.

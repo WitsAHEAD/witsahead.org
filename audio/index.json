@@ -1,6 +1,117 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-02",
+   "date": "2026-12-02",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-02.en.m4a",
+     "seconds": 108,
+     "size": 810299,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-02.fr.m4a",
+     "seconds": 113,
+     "size": 795023,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-02.es.m4a",
+     "seconds": 111,
+     "size": 793957,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-02.pt.m4a",
+     "seconds": 117,
+     "size": 800920,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-02.zh.m4a",
+     "seconds": 105,
+     "size": 753967,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "zu": {
+     "file": "briefing-2026-12-02.zu.m4a",
+     "seconds": 140,
+     "size": 1009050,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "sw": {
+     "file": "briefing-2026-12-02.sw.m4a",
+     "seconds": 103,
+     "size": 724184,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "ar": {
+     "file": "briefing-2026-12-02.ar.m4a",
+     "seconds": 120,
+     "size": 850210,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    },
+    "af": {
+     "file": "briefing-2026-12-02.af.m4a",
+     "seconds": 98,
+     "size": 690850,
+     "lead": "Dartmouth provost resigns after using AI to rewrite his own writing, CNN finds",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-02.en-luke.m4a",
+      "seconds": 94,
+      "size": 689158,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-02.fr-henri.m4a",
+      "seconds": 105,
+      "size": 768470,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-02.fr-vivienne.m4a",
+      "seconds": 104,
+      "size": 763209,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-02.fr-remy.m4a",
+      "seconds": 109,
+      "size": 806911,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-02.fr-sylvie.m4a",
+      "seconds": 106,
+      "size": 796426,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-02.fr-gerard.m4a",
+      "seconds": 109,
+      "size": 795616,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-01",
    "date": "2026-12-01",
    "files": {
@@ -4892,54 +5003,6 @@
      "size": 1138158,
      "lead": "Cape Town hosts first African THE World Academic Summit as Wits and four other South African universities rise in the world rankings",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-09-29",
-   "date": "2026-09-29",
-   "files": {
-    "en": {
-     "file": "briefing-2026-09-29.en.m4a",
-     "seconds": 117,
-     "size": 706189,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
-    },
-    "fr": {
-     "file": "briefing-2026-09-29.fr.m4a",
-     "seconds": 106,
-     "size": 624181,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
-    },
-    "es": {
-     "file": "briefing-2026-09-29.es.m4a",
-     "seconds": 106,
-     "size": 619113,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
-    },
-    "pt": {
-     "file": "briefing-2026-09-29.pt.m4a",
-     "seconds": 113,
-     "size": 697620,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
-    },
-    "zh": {
-     "file": "briefing-2026-09-29.zh.m4a",
-     "seconds": 108,
-     "size": 672418,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
-    },
-    "zu": {
-     "file": "briefing-2026-09-29.zu.m4a",
-     "seconds": 135,
-     "size": 793835,
-     "lead": "UNESCO survey finds most Latin American and Caribbean universities use AI, but few have a strategy",
-     "n": 2
     }
    }
   }

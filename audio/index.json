@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-04",
+   "date": "2026-12-04",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-04.en.m4a",
+     "seconds": 177,
+     "size": 1303241,
+     "lead": "Student Voice survey: a third of US undergraduates say AI made coursework easier, a quarter rewrite to dodge detectors",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-04.fr.m4a",
+     "seconds": 196,
+     "size": 1363101,
+     "lead": "Student Voice survey: a third of US undergraduates say AI made coursework easier, a quarter rewrite to dodge detectors",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-04.es.m4a",
+     "seconds": 197,
+     "size": 1351171,
+     "lead": "Student Voice survey: a third of US undergraduates say AI made coursework easier, a quarter rewrite to dodge detectors",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-04.pt.m4a",
+     "seconds": 205,
+     "size": 1402222,
+     "lead": "Student Voice survey: a third of US undergraduates say AI made coursework easier, a quarter rewrite to dodge detectors",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-04.zh.m4a",
+     "seconds": 191,
+     "size": 1365431,
+     "lead": "Student Voice survey: a third of US undergraduates say AI made coursework easier, a quarter rewrite to dodge detectors",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-04.en-luke.m4a",
+      "seconds": 156,
+      "size": 1174430,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-04.fr-henri.m4a",
+      "seconds": 182,
+      "size": 1277090,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-04.fr-vivienne.m4a",
+      "seconds": 180,
+      "size": 1311826,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-04.fr-remy.m4a",
+      "seconds": 186,
+      "size": 1385350,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-04.fr-sylvie.m4a",
+      "seconds": 185,
+      "size": 1359176,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-04.fr-gerard.m4a",
+      "seconds": 190,
+      "size": 1394466,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-03",
    "date": "2026-12-03",
    "files": {
@@ -5018,54 +5101,6 @@
      "size": 565297,
      "lead": "OECD data show graduate unemployment rising for the first time since its records began",
      "n": 2
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-01",
-   "date": "2026-10-01",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-01.en.m4a",
-     "seconds": 201,
-     "size": 1221070,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-01.fr.m4a",
-     "seconds": 200,
-     "size": 1174582,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-01.es.m4a",
-     "seconds": 191,
-     "size": 1116496,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-01.pt.m4a",
-     "seconds": 205,
-     "size": 1250272,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-01.zh.m4a",
-     "seconds": 199,
-     "size": 1242268,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-01.zu.m4a",
-     "seconds": 236,
-     "size": 1407688,
-     "lead": "Ghana commits to train 100,000 TVET facilitators in AI under new UNESCO and Microsoft partnership",
-     "n": 4
     }
    }
   }

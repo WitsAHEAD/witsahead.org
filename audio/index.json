@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-06",
+   "date": "2026-12-06",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-06.en.m4a",
+     "seconds": 101,
+     "size": 759257,
+     "lead": "Greek university survey: staff can judge AI, but few feel ready to guide students",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-06.fr.m4a",
+     "seconds": 100,
+     "size": 686455,
+     "lead": "Greek university survey: staff can judge AI, but few feel ready to guide students",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-06.es.m4a",
+     "seconds": 99,
+     "size": 703391,
+     "lead": "Greek university survey: staff can judge AI, but few feel ready to guide students",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-06.pt.m4a",
+     "seconds": 107,
+     "size": 747745,
+     "lead": "Greek university survey: staff can judge AI, but few feel ready to guide students",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-06.zh.m4a",
+     "seconds": 105,
+     "size": 775094,
+     "lead": "Greek university survey: staff can judge AI, but few feel ready to guide students",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-06.en-luke.m4a",
+      "seconds": 88,
+      "size": 642934,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-06.fr-henri.m4a",
+      "seconds": 94,
+      "size": 667890,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-06.fr-vivienne.m4a",
+      "seconds": 91,
+      "size": 673145,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-06.fr-remy.m4a",
+      "seconds": 93,
+      "size": 671875,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-06.fr-sylvie.m4a",
+      "seconds": 97,
+      "size": 715009,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-06.fr-gerard.m4a",
+      "seconds": 96,
+      "size": 700157,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-05",
    "date": "2026-12-05",
    "files": {
@@ -5102,75 +5185,6 @@
      "size": 788013,
      "lead": "Oxford let OpenAI train AI models on Bodleian Library texts, the Guardian reports",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-03",
-   "date": "2026-10-03",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-03.en.m4a",
-     "seconds": 211,
-     "size": 1305251,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-03.fr.m4a",
-     "seconds": 201,
-     "size": 1216060,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-03.es.m4a",
-     "seconds": 193,
-     "size": 1138334,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-03.pt.m4a",
-     "seconds": 200,
-     "size": 1222164,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-03.zh.m4a",
-     "seconds": 197,
-     "size": 1234113,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-03.zu.m4a",
-     "seconds": 232,
-     "size": 1390073,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "sw": {
-     "file": "briefing-2026-10-03.sw.m4a",
-     "seconds": 177,
-     "size": 1125179,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "ar": {
-     "file": "briefing-2026-10-03.ar.m4a",
-     "seconds": 202,
-     "size": 1223290,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
-    },
-    "af": {
-     "file": "briefing-2026-10-03.af.m4a",
-     "seconds": 163,
-     "size": 978962,
-     "lead": "AI governance becomes higher education's top technology priority for the first time, EDUCAUSE survey finds",
-     "n": 4
     }
    }
   }

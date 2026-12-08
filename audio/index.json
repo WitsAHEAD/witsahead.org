@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-08",
+   "date": "2026-12-08",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-08.en.m4a",
+     "seconds": 166,
+     "size": 1212052,
+     "lead": "Nobel laureate Geoffrey Hinton sets out the AI risks that worry him most",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-08.fr.m4a",
+     "seconds": 172,
+     "size": 1191352,
+     "lead": "Nobel laureate Geoffrey Hinton sets out the AI risks that worry him most",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-08.es.m4a",
+     "seconds": 170,
+     "size": 1174247,
+     "lead": "Nobel laureate Geoffrey Hinton sets out the AI risks that worry him most",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-08.pt.m4a",
+     "seconds": 177,
+     "size": 1247648,
+     "lead": "Nobel laureate Geoffrey Hinton sets out the AI risks that worry him most",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-08.zh.m4a",
+     "seconds": 178,
+     "size": 1291772,
+     "lead": "Nobel laureate Geoffrey Hinton sets out the AI risks that worry him most",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-08.en-luke.m4a",
+      "seconds": 145,
+      "size": 1058429,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-08.fr-henri.m4a",
+      "seconds": 159,
+      "size": 1122220,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-08.fr-vivienne.m4a",
+      "seconds": 157,
+      "size": 1147131,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-08.fr-remy.m4a",
+      "seconds": 161,
+      "size": 1189840,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-08.fr-sylvie.m4a",
+      "seconds": 161,
+      "size": 1178403,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-08.fr-gerard.m4a",
+      "seconds": 165,
+      "size": 1190468,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-07",
    "date": "2026-12-07",
    "files": {
@@ -5185,75 +5268,6 @@
      "seconds": 164,
      "size": 987116,
      "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-06",
-   "date": "2026-10-06",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-06.en.m4a",
-     "seconds": 192,
-     "size": 1135931,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-06.fr.m4a",
-     "seconds": 186,
-     "size": 1085741,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-06.es.m4a",
-     "seconds": 177,
-     "size": 1027605,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-06.pt.m4a",
-     "seconds": 190,
-     "size": 1143614,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-06.zh.m4a",
-     "seconds": 181,
-     "size": 1115800,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-06.zu.m4a",
-     "seconds": 243,
-     "size": 1461671,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "sw": {
-     "file": "briefing-2026-10-06.sw.m4a",
-     "seconds": 172,
-     "size": 1083390,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "ar": {
-     "file": "briefing-2026-10-06.ar.m4a",
-     "seconds": 194,
-     "size": 1163546,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
-     "n": 4
-    },
-    "af": {
-     "file": "briefing-2026-10-06.af.m4a",
-     "seconds": 152,
-     "size": 915374,
-     "lead": "What should a university be in the age of AI? SABC News on the first Times Higher Education summit in Africa",
      "n": 4
     }
    }

@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-09",
+   "date": "2026-12-09",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-09.en.m4a",
+     "seconds": 172,
+     "size": 1283617,
+     "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-09.fr.m4a",
+     "seconds": 179,
+     "size": 1240247,
+     "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-09.es.m4a",
+     "seconds": 179,
+     "size": 1258053,
+     "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-09.pt.m4a",
+     "seconds": 187,
+     "size": 1294246,
+     "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-09.zh.m4a",
+     "seconds": 191,
+     "size": 1387121,
+     "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-09.en-luke.m4a",
+      "seconds": 153,
+      "size": 1108028,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-09.fr-henri.m4a",
+      "seconds": 167,
+      "size": 1159473,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-09.fr-vivienne.m4a",
+      "seconds": 165,
+      "size": 1221552,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-09.fr-remy.m4a",
+      "seconds": 166,
+      "size": 1219656,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-09.fr-sylvie.m4a",
+      "seconds": 169,
+      "size": 1250734,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-09.fr-gerard.m4a",
+      "seconds": 172,
+      "size": 1236476,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-08",
    "date": "2026-12-08",
    "files": {
@@ -5227,75 +5310,6 @@
      "seconds": 165,
      "size": 959509,
      "lead": "Keeping the learning real: an integrated approach to academic integrity in the age of AI",
-     "n": 4
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-07",
-   "date": "2026-10-07",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-07.en.m4a",
-     "seconds": 201,
-     "size": 1204863,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-07.fr.m4a",
-     "seconds": 173,
-     "size": 1010237,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-07.es.m4a",
-     "seconds": 173,
-     "size": 1018592,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-07.pt.m4a",
-     "seconds": 184,
-     "size": 1093681,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-07.zh.m4a",
-     "seconds": 188,
-     "size": 1170972,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-07.zu.m4a",
-     "seconds": 249,
-     "size": 1501276,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "sw": {
-     "file": "briefing-2026-10-07.sw.m4a",
-     "seconds": 175,
-     "size": 1093485,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "ar": {
-     "file": "briefing-2026-10-07.ar.m4a",
-     "seconds": 215,
-     "size": 1296255,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
-     "n": 4
-    },
-    "af": {
-     "file": "briefing-2026-10-07.af.m4a",
-     "seconds": 164,
-     "size": 987116,
-     "lead": "Mystery-shopper study finds university enquiry replies 'costing enrolments', as ChatGPT outperforms",
      "n": 4
     }
    }

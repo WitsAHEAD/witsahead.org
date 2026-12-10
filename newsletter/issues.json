@@ -1,6 +1,34 @@
 {
  "issues": [
   {
+   "issue": 6,
+   "date": "2026-12-10",
+   "label": "Issue 6",
+   "dateLabel": "10 December 2026",
+   "preview": false,
+   "items": [
+    "2026-12-09-iu-learning-report-germany",
+    "2026-12-09-techcentral-rosman-sa-ai-policy",
+    "2026-12-05-the-universities-ai-cybersecurity-threat",
+    "2026-12-09-harish-borchers-genai-lak-trends",
+    "2026-12-09-du-cukurova-genai-gender-feedback",
+    "2026-12-05-the-agentslr-literature-review-speedup",
+    "2026-12-04-ihe-student-voice-ai-detectors",
+    "2026-12-02-cnn-dartmouth-provost-ai-scandal"
+   ],
+   "html": "newsletter/2026-12-10/issue-6.html",
+   "pdf": "newsletter/2026-12-10/issue-6.pdf",
+   "lead": "IU Learning Report finds AI use for learning in Germany rises to 58%, up from 36% in 2024",
+   "html_fr": "newsletter/2026-12-10/issue-6-fr.html",
+   "pdf_fr": "newsletter/2026-12-10/issue-6-fr.pdf",
+   "html_es": "newsletter/2026-12-10/issue-6-es.html",
+   "pdf_es": "newsletter/2026-12-10/issue-6-es.pdf",
+   "html_pt": "newsletter/2026-12-10/issue-6-pt.html",
+   "pdf_pt": "newsletter/2026-12-10/issue-6-pt.pdf",
+   "html_zh": "newsletter/2026-12-10/issue-6-zh.html",
+   "pdf_zh": "newsletter/2026-12-10/issue-6-zh.pdf"
+  },
+  {
    "issue": 5,
    "date": "2026-11-26",
    "label": "Issue 5",

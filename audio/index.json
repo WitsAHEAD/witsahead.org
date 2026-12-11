@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-11",
+   "date": "2026-12-11",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-11.en.m4a",
+     "seconds": 145,
+     "size": 1073823,
+     "lead": "Employer survey finds communication and problem-solving matter more to graduate hiring than AI skills",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-11.fr.m4a",
+     "seconds": 149,
+     "size": 1044662,
+     "lead": "Employer survey finds communication and problem-solving matter more to graduate hiring than AI skills",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-11.es.m4a",
+     "seconds": 148,
+     "size": 1051616,
+     "lead": "Employer survey finds communication and problem-solving matter more to graduate hiring than AI skills",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-11.pt.m4a",
+     "seconds": 155,
+     "size": 1098449,
+     "lead": "Employer survey finds communication and problem-solving matter more to graduate hiring than AI skills",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-11.zh.m4a",
+     "seconds": 150,
+     "size": 1082325,
+     "lead": "Employer survey finds communication and problem-solving matter more to graduate hiring than AI skills",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-11.en-luke.m4a",
+      "seconds": 123,
+      "size": 913307,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-11.fr-henri.m4a",
+      "seconds": 139,
+      "size": 974881,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-11.fr-vivienne.m4a",
+      "seconds": 135,
+      "size": 984152,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-11.fr-remy.m4a",
+      "seconds": 139,
+      "size": 1015490,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-11.fr-sylvie.m4a",
+      "seconds": 138,
+      "size": 1035958,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-11.fr-gerard.m4a",
+      "seconds": 142,
+      "size": 1032080,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-10",
    "date": "2026-12-10",
    "files": {
@@ -5311,75 +5394,6 @@
      "seconds": 185,
      "size": 1095768,
      "lead": "Global Employment Trends for Youth 2026: Back to the Future",
-     "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-09",
-   "date": "2026-10-09",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-09.en.m4a",
-     "seconds": 141,
-     "size": 925029,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "fr": {
-     "file": "briefing-2026-10-09.fr.m4a",
-     "seconds": 132,
-     "size": 831043,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "es": {
-     "file": "briefing-2026-10-09.es.m4a",
-     "seconds": 117,
-     "size": 768167,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "pt": {
-     "file": "briefing-2026-10-09.pt.m4a",
-     "seconds": 151,
-     "size": 975171,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "zh": {
-     "file": "briefing-2026-10-09.zh.m4a",
-     "seconds": 141,
-     "size": 904153,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "sw": {
-     "file": "briefing-2026-10-09.sw.m4a",
-     "seconds": 145,
-     "size": 877208,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "ar": {
-     "file": "briefing-2026-10-09.ar.m4a",
-     "seconds": 170,
-     "size": 1014344,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "af": {
-     "file": "briefing-2026-10-09.af.m4a",
-     "seconds": 130,
-     "size": 772617,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
-     "n": 3
-    },
-    "zu": {
-     "file": "briefing-2026-10-09.zu.m4a",
-     "seconds": 181,
-     "size": 1046203,
-     "lead": "UCT summit puts AI, inequality and future of universities in spotlight",
      "n": 3
     }
    }

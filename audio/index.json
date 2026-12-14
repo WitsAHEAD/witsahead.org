@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-14",
+   "date": "2026-12-14",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-14.en.m4a",
+     "seconds": 139,
+     "size": 1049949,
+     "lead": "Rwanda's Education Ministry calls on African universities to put AI skills in every discipline",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-14.fr.m4a",
+     "seconds": 144,
+     "size": 1000104,
+     "lead": "Rwanda's Education Ministry calls on African universities to put AI skills in every discipline",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-14.es.m4a",
+     "seconds": 149,
+     "size": 1052366,
+     "lead": "Rwanda's Education Ministry calls on African universities to put AI skills in every discipline",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-14.pt.m4a",
+     "seconds": 156,
+     "size": 1101019,
+     "lead": "Rwanda's Education Ministry calls on African universities to put AI skills in every discipline",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-14.zh.m4a",
+     "seconds": 161,
+     "size": 1161700,
+     "lead": "Rwanda's Education Ministry calls on African universities to put AI skills in every discipline",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-14.en-luke.m4a",
+      "seconds": 123,
+      "size": 902111,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-14.fr-henri.m4a",
+      "seconds": 135,
+      "size": 976155,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-14.fr-vivienne.m4a",
+      "seconds": 133,
+      "size": 985970,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-14.fr-remy.m4a",
+      "seconds": 134,
+      "size": 987696,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-14.fr-sylvie.m4a",
+      "seconds": 137,
+      "size": 1022685,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-14.fr-gerard.m4a",
+      "seconds": 138,
+      "size": 997403,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-13",
    "date": "2026-12-13",
    "files": {
@@ -5438,75 +5521,6 @@
      "size": 939535,
      "lead": "More universities end Turnitin contracts as concerns mount",
      "n": 2
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-12",
-   "date": "2026-10-12",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-12.en.m4a",
-     "seconds": 158,
-     "size": 953511,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "fr": {
-     "file": "briefing-2026-10-12.fr.m4a",
-     "seconds": 158,
-     "size": 938789,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "es": {
-     "file": "briefing-2026-10-12.es.m4a",
-     "seconds": 152,
-     "size": 911391,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "pt": {
-     "file": "briefing-2026-10-12.pt.m4a",
-     "seconds": 162,
-     "size": 990338,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "zh": {
-     "file": "briefing-2026-10-12.zh.m4a",
-     "seconds": 156,
-     "size": 970417,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "sw": {
-     "file": "briefing-2026-10-12.sw.m4a",
-     "seconds": 152,
-     "size": 945145,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "ar": {
-     "file": "briefing-2026-10-12.ar.m4a",
-     "seconds": 179,
-     "size": 1077385,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "af": {
-     "file": "briefing-2026-10-12.af.m4a",
-     "seconds": 139,
-     "size": 831267,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
-    },
-    "zu": {
-     "file": "briefing-2026-10-12.zu.m4a",
-     "seconds": 199,
-     "size": 1199030,
-     "lead": "UNESCO and Codemao's AI coding drive reaches more African classrooms",
-     "n": 3
     }
    }
   }

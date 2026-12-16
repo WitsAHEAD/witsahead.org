@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-16",
+   "date": "2026-12-16",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-16.en.m4a",
+     "seconds": 144,
+     "size": 1065834,
+     "lead": "Study: generative AI is forcing professions to redefine how they prove expertise, not just which tasks they still do",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-16.fr.m4a",
+     "seconds": 148,
+     "size": 1029290,
+     "lead": "Study: generative AI is forcing professions to redefine how they prove expertise, not just which tasks they still do",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-16.es.m4a",
+     "seconds": 142,
+     "size": 994988,
+     "lead": "Study: generative AI is forcing professions to redefine how they prove expertise, not just which tasks they still do",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-16.pt.m4a",
+     "seconds": 150,
+     "size": 1023000,
+     "lead": "Study: generative AI is forcing professions to redefine how they prove expertise, not just which tasks they still do",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-16.zh.m4a",
+     "seconds": 153,
+     "size": 1099188,
+     "lead": "Study: generative AI is forcing professions to redefine how they prove expertise, not just which tasks they still do",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-16.en-luke.m4a",
+      "seconds": 132,
+      "size": 970421,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-16.fr-henri.m4a",
+      "seconds": 138,
+      "size": 1000527,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-16.fr-vivienne.m4a",
+      "seconds": 133,
+      "size": 977910,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-16.fr-remy.m4a",
+      "seconds": 137,
+      "size": 1014363,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-16.fr-sylvie.m4a",
+      "seconds": 141,
+      "size": 1024798,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-16.fr-gerard.m4a",
+      "seconds": 142,
+      "size": 1010666,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-15",
    "date": "2026-12-15",
    "files": {
@@ -5522,75 +5605,6 @@
      "size": 1148817,
      "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-14",
-   "date": "2026-10-14",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-14.en.m4a",
-     "seconds": 196,
-     "size": 1202859,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-14.fr.m4a",
-     "seconds": 179,
-     "size": 1059253,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-14.es.m4a",
-     "seconds": 172,
-     "size": 1017097,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-14.pt.m4a",
-     "seconds": 180,
-     "size": 1088177,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-14.zh.m4a",
-     "seconds": 174,
-     "size": 1080286,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "sw": {
-     "file": "briefing-2026-10-14.sw.m4a",
-     "seconds": 168,
-     "size": 1053583,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "ar": {
-     "file": "briefing-2026-10-14.ar.m4a",
-     "seconds": 209,
-     "size": 1262630,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "af": {
-     "file": "briefing-2026-10-14.af.m4a",
-     "seconds": 159,
-     "size": 955846,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-14.zu.m4a",
-     "seconds": 237,
-     "size": 1427365,
-     "lead": "UNESCO study finds 87% of Latin American and Caribbean universities already use AI, but only 26% have a formal strategy",
-     "n": 4
     }
    }
   }

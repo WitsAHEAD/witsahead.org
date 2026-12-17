@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-17",
+   "date": "2026-12-17",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-17.en.m4a",
+     "seconds": 187,
+     "size": 1392715,
+     "lead": "Systematic review: most evidence on university AI governance in the Global South measures opinion, not institutional action",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-17.fr.m4a",
+     "seconds": 183,
+     "size": 1268619,
+     "lead": "Systematic review: most evidence on university AI governance in the Global South measures opinion, not institutional action",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-17.es.m4a",
+     "seconds": 174,
+     "size": 1213074,
+     "lead": "Systematic review: most evidence on university AI governance in the Global South measures opinion, not institutional action",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-17.pt.m4a",
+     "seconds": 185,
+     "size": 1294066,
+     "lead": "Systematic review: most evidence on university AI governance in the Global South measures opinion, not institutional action",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-17.zh.m4a",
+     "seconds": 192,
+     "size": 1377455,
+     "lead": "Systematic review: most evidence on university AI governance in the Global South measures opinion, not institutional action",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-17.en-luke.m4a",
+      "seconds": 163,
+      "size": 1209664,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-17.fr-henri.m4a",
+      "seconds": 170,
+      "size": 1212712,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-17.fr-vivienne.m4a",
+      "seconds": 169,
+      "size": 1243750,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-17.fr-remy.m4a",
+      "seconds": 173,
+      "size": 1266160,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-17.fr-sylvie.m4a",
+      "seconds": 174,
+      "size": 1302178,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-17.fr-gerard.m4a",
+      "seconds": 176,
+      "size": 1260878,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-16",
    "date": "2026-12-16",
    "files": {
@@ -5564,75 +5647,6 @@
      "size": 1287149,
      "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
      "n": 4
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-15",
-   "date": "2026-10-15",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-15.en.m4a",
-     "seconds": 161,
-     "size": 984899,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "fr": {
-     "file": "briefing-2026-10-15.fr.m4a",
-     "seconds": 144,
-     "size": 843957,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "es": {
-     "file": "briefing-2026-10-15.es.m4a",
-     "seconds": 136,
-     "size": 785387,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "pt": {
-     "file": "briefing-2026-10-15.pt.m4a",
-     "seconds": 148,
-     "size": 902802,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "zh": {
-     "file": "briefing-2026-10-15.zh.m4a",
-     "seconds": 135,
-     "size": 829698,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "sw": {
-     "file": "briefing-2026-10-15.sw.m4a",
-     "seconds": 150,
-     "size": 948374,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "ar": {
-     "file": "briefing-2026-10-15.ar.m4a",
-     "seconds": 173,
-     "size": 1052112,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "af": {
-     "file": "briefing-2026-10-15.af.m4a",
-     "seconds": 133,
-     "size": 795436,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
-    },
-    "zu": {
-     "file": "briefing-2026-10-15.zu.m4a",
-     "seconds": 192,
-     "size": 1148817,
-     "lead": "Wits researchers argue Africa must set its own AI research agenda, not just apply others' tools",
-     "n": 3
     }
    }
   }

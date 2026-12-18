@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-18",
+   "date": "2026-12-18",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-18.en.m4a",
+     "seconds": 147,
+     "size": 1094808,
+     "lead": "University World News commentary: the greatest AI risk for universities is institutional paralysis, not cheating",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-18.fr.m4a",
+     "seconds": 159,
+     "size": 1107573,
+     "lead": "University World News commentary: the greatest AI risk for universities is institutional paralysis, not cheating",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-18.es.m4a",
+     "seconds": 152,
+     "size": 1071870,
+     "lead": "University World News commentary: the greatest AI risk for universities is institutional paralysis, not cheating",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-18.pt.m4a",
+     "seconds": 161,
+     "size": 1126898,
+     "lead": "University World News commentary: the greatest AI risk for universities is institutional paralysis, not cheating",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-18.zh.m4a",
+     "seconds": 161,
+     "size": 1155868,
+     "lead": "University World News commentary: the greatest AI risk for universities is institutional paralysis, not cheating",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-18.en-luke.m4a",
+      "seconds": 132,
+      "size": 965892,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-18.fr-henri.m4a",
+      "seconds": 147,
+      "size": 1072354,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-18.fr-vivienne.m4a",
+      "seconds": 144,
+      "size": 1057730,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-18.fr-remy.m4a",
+      "seconds": 148,
+      "size": 1087752,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-18.fr-sylvie.m4a",
+      "seconds": 150,
+      "size": 1109537,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-18.fr-gerard.m4a",
+      "seconds": 153,
+      "size": 1100268,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-17",
    "date": "2026-12-17",
    "files": {
@@ -5606,75 +5689,6 @@
      "size": 1181910,
      "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-16",
-   "date": "2026-10-16",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-16.en.m4a",
-     "seconds": 185,
-     "size": 1129227,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "fr": {
-     "file": "briefing-2026-10-16.fr.m4a",
-     "seconds": 164,
-     "size": 955528,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "es": {
-     "file": "briefing-2026-10-16.es.m4a",
-     "seconds": 165,
-     "size": 951439,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "pt": {
-     "file": "briefing-2026-10-16.pt.m4a",
-     "seconds": 173,
-     "size": 1042652,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "zh": {
-     "file": "briefing-2026-10-16.zh.m4a",
-     "seconds": 167,
-     "size": 1031771,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "sw": {
-     "file": "briefing-2026-10-16.sw.m4a",
-     "seconds": 158,
-     "size": 985092,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "ar": {
-     "file": "briefing-2026-10-16.ar.m4a",
-     "seconds": 200,
-     "size": 1202434,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "af": {
-     "file": "briefing-2026-10-16.af.m4a",
-     "seconds": 153,
-     "size": 914346,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
-    },
-    "zu": {
-     "file": "briefing-2026-10-16.zu.m4a",
-     "seconds": 217,
-     "size": 1287149,
-     "lead": "Study finds AI grading tools miss most student misconceptions despite accurate scores",
-     "n": 4
     }
    }
   }

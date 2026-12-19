@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-19",
+   "date": "2026-12-19",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-19.en.m4a",
+     "seconds": 197,
+     "size": 1444229,
+     "lead": "Lilly Endowment commits nearly $292 million to AI projects at 35 Indiana colleges and universities",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-19.fr.m4a",
+     "seconds": 204,
+     "size": 1423469,
+     "lead": "Lilly Endowment commits nearly $292 million to AI projects at 35 Indiana colleges and universities",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-19.es.m4a",
+     "seconds": 198,
+     "size": 1370666,
+     "lead": "Lilly Endowment commits nearly $292 million to AI projects at 35 Indiana colleges and universities",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-19.pt.m4a",
+     "seconds": 207,
+     "size": 1463083,
+     "lead": "Lilly Endowment commits nearly $292 million to AI projects at 35 Indiana colleges and universities",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-19.zh.m4a",
+     "seconds": 186,
+     "size": 1331414,
+     "lead": "Lilly Endowment commits nearly $292 million to AI projects at 35 Indiana colleges and universities",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-19.en-luke.m4a",
+      "seconds": 171,
+      "size": 1269311,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-19.fr-henri.m4a",
+      "seconds": 188,
+      "size": 1336709,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-19.fr-vivienne.m4a",
+      "seconds": 188,
+      "size": 1385543,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-19.fr-remy.m4a",
+      "seconds": 191,
+      "size": 1402148,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-19.fr-sylvie.m4a",
+      "seconds": 193,
+      "size": 1420413,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-19.fr-gerard.m4a",
+      "seconds": 196,
+      "size": 1419296,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-18",
    "date": "2026-12-18",
    "files": {
@@ -5648,75 +5731,6 @@
      "size": 825653,
      "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
      "n": 2
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-17",
-   "date": "2026-10-17",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-17.en.m4a",
-     "seconds": 157,
-     "size": 927926,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "fr": {
-     "file": "briefing-2026-10-17.fr.m4a",
-     "seconds": 154,
-     "size": 905255,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "es": {
-     "file": "briefing-2026-10-17.es.m4a",
-     "seconds": 154,
-     "size": 927856,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "pt": {
-     "file": "briefing-2026-10-17.pt.m4a",
-     "seconds": 158,
-     "size": 960027,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "zh": {
-     "file": "briefing-2026-10-17.zh.m4a",
-     "seconds": 152,
-     "size": 953054,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "sw": {
-     "file": "briefing-2026-10-17.sw.m4a",
-     "seconds": 140,
-     "size": 871285,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "ar": {
-     "file": "briefing-2026-10-17.ar.m4a",
-     "seconds": 163,
-     "size": 980827,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "af": {
-     "file": "briefing-2026-10-17.af.m4a",
-     "seconds": 129,
-     "size": 756645,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
-    },
-    "zu": {
-     "file": "briefing-2026-10-17.zu.m4a",
-     "seconds": 195,
-     "size": 1181910,
-     "lead": "Study finds students who earn the same grade can have done very different amounts of their own thinking with AI help",
-     "n": 3
     }
    }
   }

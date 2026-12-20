@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-20",
+   "date": "2026-12-20",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-20.en.m4a",
+     "seconds": 113,
+     "size": 844810,
+     "lead": "UNESCO and UCL report finds AI chatbots know climate basics but abandon correct answers when users push back",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-20.fr.m4a",
+     "seconds": 103,
+     "size": 722568,
+     "lead": "UNESCO and UCL report finds AI chatbots know climate basics but abandon correct answers when users push back",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-20.es.m4a",
+     "seconds": 98,
+     "size": 683265,
+     "lead": "UNESCO and UCL report finds AI chatbots know climate basics but abandon correct answers when users push back",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-20.pt.m4a",
+     "seconds": 107,
+     "size": 748605,
+     "lead": "UNESCO and UCL report finds AI chatbots know climate basics but abandon correct answers when users push back",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-20.zh.m4a",
+     "seconds": 110,
+     "size": 791665,
+     "lead": "UNESCO and UCL report finds AI chatbots know climate basics but abandon correct answers when users push back",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-20.en-luke.m4a",
+      "seconds": 95,
+      "size": 691109,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-20.fr-henri.m4a",
+      "seconds": 96,
+      "size": 676424,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-20.fr-vivienne.m4a",
+      "seconds": 92,
+      "size": 682414,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-20.fr-remy.m4a",
+      "seconds": 95,
+      "size": 704933,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-20.fr-sylvie.m4a",
+      "seconds": 95,
+      "size": 686938,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-20.fr-gerard.m4a",
+      "seconds": 99,
+      "size": 719433,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-19",
    "date": "2026-12-19",
    "files": {
@@ -5690,75 +5773,6 @@
      "size": 985922,
      "lead": "Seven-country study finds universities at very different stages of AI readiness",
      "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-18",
-   "date": "2026-10-18",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-18.en.m4a",
-     "seconds": 118,
-     "size": 693262,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "fr": {
-     "file": "briefing-2026-10-18.fr.m4a",
-     "seconds": 113,
-     "size": 655779,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "es": {
-     "file": "briefing-2026-10-18.es.m4a",
-     "seconds": 110,
-     "size": 656082,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "pt": {
-     "file": "briefing-2026-10-18.pt.m4a",
-     "seconds": 119,
-     "size": 724095,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "zh": {
-     "file": "briefing-2026-10-18.zh.m4a",
-     "seconds": 109,
-     "size": 671245,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "sw": {
-     "file": "briefing-2026-10-18.sw.m4a",
-     "seconds": 110,
-     "size": 687476,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "ar": {
-     "file": "briefing-2026-10-18.ar.m4a",
-     "seconds": 125,
-     "size": 748691,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "af": {
-     "file": "briefing-2026-10-18.af.m4a",
-     "seconds": 98,
-     "size": 576074,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
-    },
-    "zu": {
-     "file": "briefing-2026-10-18.zu.m4a",
-     "seconds": 137,
-     "size": 825653,
-     "lead": "New tool scrambles assignment images so AI reading systems fail, but people can still read them",
-     "n": 2
     }
    }
   }

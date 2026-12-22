@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-22",
+   "date": "2026-12-22",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-22.en.m4a",
+     "seconds": 106,
+     "size": 791107,
+     "lead": "More frequent generative AI use linked to weaker academic integrity perceptions through moral disengagement, study of 1,213 Chinese students finds",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-22.fr.m4a",
+     "seconds": 105,
+     "size": 724692,
+     "lead": "More frequent generative AI use linked to weaker academic integrity perceptions through moral disengagement, study of 1,213 Chinese students finds",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-22.es.m4a",
+     "seconds": 102,
+     "size": 722667,
+     "lead": "More frequent generative AI use linked to weaker academic integrity perceptions through moral disengagement, study of 1,213 Chinese students finds",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-22.pt.m4a",
+     "seconds": 111,
+     "size": 786267,
+     "lead": "More frequent generative AI use linked to weaker academic integrity perceptions through moral disengagement, study of 1,213 Chinese students finds",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-22.zh.m4a",
+     "seconds": 108,
+     "size": 774366,
+     "lead": "More frequent generative AI use linked to weaker academic integrity perceptions through moral disengagement, study of 1,213 Chinese students finds",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-22.en-luke.m4a",
+      "seconds": 92,
+      "size": 681082,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-22.fr-henri.m4a",
+      "seconds": 97,
+      "size": 698498,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-22.fr-vivienne.m4a",
+      "seconds": 97,
+      "size": 707536,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-22.fr-remy.m4a",
+      "seconds": 98,
+      "size": 732231,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-22.fr-sylvie.m4a",
+      "seconds": 101,
+      "size": 752489,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-22.fr-gerard.m4a",
+      "seconds": 102,
+      "size": 740046,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-21",
    "date": "2026-12-21",
    "files": {
@@ -5801,75 +5884,6 @@
      "seconds": 191,
      "size": 1154133,
      "lead": "UNESCO opens global consultation on governing AI so that education remains a common good",
-     "n": 3
-    }
-   }
-  },
-  {
-   "stem": "briefing-2026-10-20",
-   "date": "2026-10-20",
-   "files": {
-    "en": {
-     "file": "briefing-2026-10-20.en.m4a",
-     "seconds": 157,
-     "size": 968987,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "fr": {
-     "file": "briefing-2026-10-20.fr.m4a",
-     "seconds": 157,
-     "size": 936178,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "es": {
-     "file": "briefing-2026-10-20.es.m4a",
-     "seconds": 153,
-     "size": 913423,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "pt": {
-     "file": "briefing-2026-10-20.pt.m4a",
-     "seconds": 159,
-     "size": 983859,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "zh": {
-     "file": "briefing-2026-10-20.zh.m4a",
-     "seconds": 163,
-     "size": 1024896,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "sw": {
-     "file": "briefing-2026-10-20.sw.m4a",
-     "seconds": 218,
-     "size": 1427406,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "ar": {
-     "file": "briefing-2026-10-20.ar.m4a",
-     "seconds": 240,
-     "size": 1501894,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "af": {
-     "file": "briefing-2026-10-20.af.m4a",
-     "seconds": 192,
-     "size": 1201257,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
-     "n": 3
-    },
-    "zu": {
-     "file": "briefing-2026-10-20.zu.m4a",
-     "seconds": 236,
-     "size": 1454866,
-     "lead": "Universities in Korea, Singapore and the United Kingdom take different paths to redesign teaching for AI",
      "n": 3
     }
    }

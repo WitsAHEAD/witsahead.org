@@ -1,6 +1,34 @@
 {
  "issues": [
   {
+   "issue": 7,
+   "date": "2026-12-24",
+   "label": "Issue 7",
+   "dateLabel": "24 December 2026",
+   "preview": false,
+   "items": [
+    "2026-12-24-aaup-uwn-state-of-ai-higher-education",
+    "2026-12-24-up-teach-ai-enhanced-teaching",
+    "2026-12-21-rand-uk-ai-research-survey",
+    "2026-12-22-lv-genai-academic-integrity-moral-disengagement",
+    "2026-12-22-jla-early-warning-support-workflow",
+    "2026-12-19-mangosuthu-ai-paradox-academics",
+    "2026-12-16-xiao-cao-karunakaran-occupational-credentialing-genai",
+    "2026-12-24-unesco-ethics-of-ai-video"
+   ],
+   "html": "newsletter/2026-12-24/issue-7.html",
+   "pdf": "newsletter/2026-12-24/issue-7.pdf",
+   "lead": "AAUP survey: American professors call AI a labour, governance and civil rights issue for universities",
+   "html_fr": "newsletter/2026-12-24/issue-7-fr.html",
+   "pdf_fr": "newsletter/2026-12-24/issue-7-fr.pdf",
+   "html_es": "newsletter/2026-12-24/issue-7-es.html",
+   "pdf_es": "newsletter/2026-12-24/issue-7-es.pdf",
+   "html_pt": "newsletter/2026-12-24/issue-7-pt.html",
+   "pdf_pt": "newsletter/2026-12-24/issue-7-pt.pdf",
+   "html_zh": "newsletter/2026-12-24/issue-7-zh.html",
+   "pdf_zh": "newsletter/2026-12-24/issue-7-zh.pdf"
+  },
+  {
    "issue": 6,
    "date": "2026-12-10",
    "label": "Issue 6",

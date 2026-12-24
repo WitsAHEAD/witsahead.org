@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-24",
+   "date": "2026-12-24",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-24.en.m4a",
+     "seconds": 182,
+     "size": 1330192,
+     "lead": "University of Pretoria rolls out Senate-approved AI teaching model with a 'traffic light' system for assignments",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-24.fr.m4a",
+     "seconds": 189,
+     "size": 1322957,
+     "lead": "University of Pretoria rolls out Senate-approved AI teaching model with a 'traffic light' system for assignments",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-24.es.m4a",
+     "seconds": 185,
+     "size": 1295838,
+     "lead": "University of Pretoria rolls out Senate-approved AI teaching model with a 'traffic light' system for assignments",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-24.pt.m4a",
+     "seconds": 194,
+     "size": 1337585,
+     "lead": "University of Pretoria rolls out Senate-approved AI teaching model with a 'traffic light' system for assignments",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-24.zh.m4a",
+     "seconds": 195,
+     "size": 1401831,
+     "lead": "University of Pretoria rolls out Senate-approved AI teaching model with a 'traffic light' system for assignments",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-24.en-luke.m4a",
+      "seconds": 164,
+      "size": 1216546,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-24.fr-henri.m4a",
+      "seconds": 175,
+      "size": 1257625,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-24.fr-vivienne.m4a",
+      "seconds": 171,
+      "size": 1242288,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-24.fr-remy.m4a",
+      "seconds": 174,
+      "size": 1278105,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-24.fr-sylvie.m4a",
+      "seconds": 175,
+      "size": 1285459,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-24.fr-gerard.m4a",
+      "seconds": 182,
+      "size": 1324044,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-23",
    "date": "2026-12-23",
    "files": {
@@ -5951,11 +6034,6 @@
   {
    "stem": "briefing-2026-10-23",
    "date": "2026-10-23",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-22",
-   "date": "2026-10-22",
    "files": {}
   }
  ]

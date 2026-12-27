@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-27",
+   "date": "2026-12-27",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-27.en.m4a",
+     "seconds": 107,
+     "size": 790569,
+     "lead": "Only six national AI strategies address equity in higher education, WAHEN review finds",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-27.fr.m4a",
+     "seconds": 112,
+     "size": 784087,
+     "lead": "Only six national AI strategies address equity in higher education, WAHEN review finds",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-27.es.m4a",
+     "seconds": 107,
+     "size": 755750,
+     "lead": "Only six national AI strategies address equity in higher education, WAHEN review finds",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-27.pt.m4a",
+     "seconds": 116,
+     "size": 807656,
+     "lead": "Only six national AI strategies address equity in higher education, WAHEN review finds",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-27.zh.m4a",
+     "seconds": 109,
+     "size": 808518,
+     "lead": "Only six national AI strategies address equity in higher education, WAHEN review finds",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-27.en-luke.m4a",
+      "seconds": 89,
+      "size": 664316,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-27.fr-henri.m4a",
+      "seconds": 104,
+      "size": 749652,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-27.fr-vivienne.m4a",
+      "seconds": 107,
+      "size": 801503,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-27.fr-remy.m4a",
+      "seconds": 108,
+      "size": 790006,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-27.fr-sylvie.m4a",
+      "seconds": 107,
+      "size": 792433,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-27.fr-gerard.m4a",
+      "seconds": 108,
+      "size": 771226,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-26",
    "date": "2026-12-26",
    "files": {
@@ -6233,11 +6316,6 @@
   {
    "stem": "briefing-2026-10-26",
    "date": "2026-10-26",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-25",
-   "date": "2026-10-25",
    "files": {}
   }
  ]

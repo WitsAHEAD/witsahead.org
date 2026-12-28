@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-28",
+   "date": "2026-12-28",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-28.en.m4a",
+     "seconds": 106,
+     "size": 796179,
+     "lead": "Google launches Skilling Africa hub to train 3 million people in digital and AI skills by 2030",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2026-12-28.fr.m4a",
+     "seconds": 112,
+     "size": 793513,
+     "lead": "Google launches Skilling Africa hub to train 3 million people in digital and AI skills by 2030",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2026-12-28.es.m4a",
+     "seconds": 108,
+     "size": 764413,
+     "lead": "Google launches Skilling Africa hub to train 3 million people in digital and AI skills by 2030",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2026-12-28.pt.m4a",
+     "seconds": 118,
+     "size": 824046,
+     "lead": "Google launches Skilling Africa hub to train 3 million people in digital and AI skills by 2030",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2026-12-28.zh.m4a",
+     "seconds": 112,
+     "size": 798361,
+     "lead": "Google launches Skilling Africa hub to train 3 million people in digital and AI skills by 2030",
+     "n": 2
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-28.en-luke.m4a",
+      "seconds": 93,
+      "size": 690727,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-28.fr-henri.m4a",
+      "seconds": 105,
+      "size": 750481,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-28.fr-vivienne.m4a",
+      "seconds": 101,
+      "size": 743896,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-28.fr-remy.m4a",
+      "seconds": 102,
+      "size": 750174,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-28.fr-sylvie.m4a",
+      "seconds": 106,
+      "size": 790385,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-28.fr-gerard.m4a",
+      "seconds": 108,
+      "size": 774626,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-27",
    "date": "2026-12-27",
    "files": {
@@ -6339,11 +6422,6 @@
   {
    "stem": "briefing-2026-10-27",
    "date": "2026-10-27",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-26",
-   "date": "2026-10-26",
    "files": {}
   }
  ]

@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-29",
+   "date": "2026-12-29",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-29.en.m4a",
+     "seconds": 139,
+     "size": 1033081,
+     "lead": "Google-funded programme trains lecturers at 30 African universities to teach AI",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-29.fr.m4a",
+     "seconds": 149,
+     "size": 1025949,
+     "lead": "Google-funded programme trains lecturers at 30 African universities to teach AI",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-29.es.m4a",
+     "seconds": 142,
+     "size": 993684,
+     "lead": "Google-funded programme trains lecturers at 30 African universities to teach AI",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-29.pt.m4a",
+     "seconds": 150,
+     "size": 1041057,
+     "lead": "Google-funded programme trains lecturers at 30 African universities to teach AI",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-29.zh.m4a",
+     "seconds": 149,
+     "size": 1062507,
+     "lead": "Google-funded programme trains lecturers at 30 African universities to teach AI",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-29.en-luke.m4a",
+      "seconds": 121,
+      "size": 893858,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-29.fr-henri.m4a",
+      "seconds": 138,
+      "size": 982042,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-29.fr-vivienne.m4a",
+      "seconds": 136,
+      "size": 1000049,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-29.fr-remy.m4a",
+      "seconds": 138,
+      "size": 1038537,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-29.fr-sylvie.m4a",
+      "seconds": 142,
+      "size": 1057660,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-29.fr-gerard.m4a",
+      "seconds": 143,
+      "size": 1047674,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-28",
    "date": "2026-12-28",
    "files": {
@@ -6445,11 +6528,6 @@
   {
    "stem": "briefing-2026-10-28",
    "date": "2026-10-28",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-27",
-   "date": "2026-10-27",
    "files": {}
   }
  ]

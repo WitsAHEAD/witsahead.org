@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-30",
+   "date": "2026-12-30",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-30.en.m4a",
+     "seconds": 171,
+     "size": 1270547,
+     "lead": "Nature study finds AI-hallucinated citations disproportionately credit prominent men",
+     "n": 4
+    },
+    "fr": {
+     "file": "briefing-2026-12-30.fr.m4a",
+     "seconds": 178,
+     "size": 1223383,
+     "lead": "Nature study finds AI-hallucinated citations disproportionately credit prominent men",
+     "n": 4
+    },
+    "es": {
+     "file": "briefing-2026-12-30.es.m4a",
+     "seconds": 181,
+     "size": 1255877,
+     "lead": "Nature study finds AI-hallucinated citations disproportionately credit prominent men",
+     "n": 4
+    },
+    "pt": {
+     "file": "briefing-2026-12-30.pt.m4a",
+     "seconds": 189,
+     "size": 1318710,
+     "lead": "Nature study finds AI-hallucinated citations disproportionately credit prominent men",
+     "n": 4
+    },
+    "zh": {
+     "file": "briefing-2026-12-30.zh.m4a",
+     "seconds": 183,
+     "size": 1311128,
+     "lead": "Nature study finds AI-hallucinated citations disproportionately credit prominent men",
+     "n": 4
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-30.en-luke.m4a",
+      "seconds": 150,
+      "size": 1113411,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-30.fr-henri.m4a",
+      "seconds": 165,
+      "size": 1159851,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-30.fr-vivienne.m4a",
+      "seconds": 163,
+      "size": 1198755,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-30.fr-remy.m4a",
+      "seconds": 167,
+      "size": 1240058,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-30.fr-sylvie.m4a",
+      "seconds": 172,
+      "size": 1269841,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-30.fr-gerard.m4a",
+      "seconds": 169,
+      "size": 1208778,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-29",
    "date": "2026-12-29",
    "files": {
@@ -6551,11 +6634,6 @@
   {
    "stem": "briefing-2026-10-29",
    "date": "2026-10-29",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-28",
-   "date": "2026-10-28",
    "files": {}
   }
  ]

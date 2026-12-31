@@ -1,6 +1,89 @@
 {
  "editions": [
   {
+   "stem": "briefing-2026-12-31",
+   "date": "2026-12-31",
+   "files": {
+    "en": {
+     "file": "briefing-2026-12-31.en.m4a",
+     "seconds": 138,
+     "size": 1028512,
+     "lead": "Honduras's national university launches an AI strategy with 90,000 Google Gemini licences",
+     "n": 3
+    },
+    "fr": {
+     "file": "briefing-2026-12-31.fr.m4a",
+     "seconds": 137,
+     "size": 954805,
+     "lead": "Honduras's national university launches an AI strategy with 90,000 Google Gemini licences",
+     "n": 3
+    },
+    "es": {
+     "file": "briefing-2026-12-31.es.m4a",
+     "seconds": 136,
+     "size": 943090,
+     "lead": "Honduras's national university launches an AI strategy with 90,000 Google Gemini licences",
+     "n": 3
+    },
+    "pt": {
+     "file": "briefing-2026-12-31.pt.m4a",
+     "seconds": 145,
+     "size": 1008582,
+     "lead": "Honduras's national university launches an AI strategy with 90,000 Google Gemini licences",
+     "n": 3
+    },
+    "zh": {
+     "file": "briefing-2026-12-31.zh.m4a",
+     "seconds": 141,
+     "size": 1011033,
+     "lead": "Honduras's national university launches an AI strategy with 90,000 Google Gemini licences",
+     "n": 3
+    }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2026-12-31.en-luke.m4a",
+      "seconds": 123,
+      "size": 901325,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2026-12-31.fr-henri.m4a",
+      "seconds": 127,
+      "size": 898472,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2026-12-31.fr-vivienne.m4a",
+      "seconds": 125,
+      "size": 914473,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2026-12-31.fr-remy.m4a",
+      "seconds": 125,
+      "size": 925027,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2026-12-31.fr-sylvie.m4a",
+      "seconds": 130,
+      "size": 964106,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2026-12-31.fr-gerard.m4a",
+      "seconds": 131,
+      "size": 947478,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-30",
    "date": "2026-12-30",
    "files": {
@@ -6657,11 +6740,6 @@
   {
    "stem": "briefing-2026-10-30",
    "date": "2026-10-30",
-   "files": {}
-  },
-  {
-   "stem": "briefing-2026-10-29",
-   "date": "2026-10-29",
    "files": {}
   }
  ]

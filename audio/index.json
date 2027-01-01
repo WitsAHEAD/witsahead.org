@@ -1,6 +1,47 @@
 {
  "editions": [
   {
+   "stem": "briefing-2027-01-01",
+   "date": "2027-01-01",
+   "files": {
+    "en": {
+     "file": "briefing-2027-01-01.en.m4a",
+     "seconds": 101,
+     "size": 660838,
+     "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
+     "n": 2
+    },
+    "fr": {
+     "file": "briefing-2027-01-01.fr.m4a",
+     "seconds": 87,
+     "size": 543430,
+     "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
+     "n": 2
+    },
+    "es": {
+     "file": "briefing-2027-01-01.es.m4a",
+     "seconds": 75,
+     "size": 489443,
+     "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
+     "n": 2
+    },
+    "pt": {
+     "file": "briefing-2027-01-01.pt.m4a",
+     "seconds": 100,
+     "size": 639463,
+     "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
+     "n": 2
+    },
+    "zh": {
+     "file": "briefing-2027-01-01.zh.m4a",
+     "seconds": 102,
+     "size": 653431,
+     "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
+     "n": 2
+    }
+   }
+  },
+  {
    "stem": "briefing-2026-12-31",
    "date": "2026-12-31",
    "files": {
@@ -6764,11 +6805,6 @@
      }
     }
    }
-  },
-  {
-   "stem": "briefing-2026-10-30",
-   "date": "2026-10-30",
-   "files": {}
   }
  ]
 }

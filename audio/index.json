@@ -39,6 +39,48 @@
      "lead": "Tamil Nadu signs AI and skills agreements with Cambridge and East London universities",
      "n": 2
     }
+   },
+   "voices": {
+    "en": {
+     "luke": {
+      "file": "briefing-2027-01-01.en-luke.m4a",
+      "seconds": 90,
+      "size": 657003,
+      "voice": "en-ZA-Luke:DragonHDOmniLatestNeural"
+     }
+    },
+    "fr": {
+     "henri": {
+      "file": "briefing-2027-01-01.fr-henri.m4a",
+      "seconds": 95,
+      "size": 689820,
+      "voice": "fr-FR-HenriNeural"
+     },
+     "vivienne": {
+      "file": "briefing-2027-01-01.fr-vivienne.m4a",
+      "seconds": 93,
+      "size": 683076,
+      "voice": "fr-FR-Vivienne:DragonHDLatestNeural"
+     },
+     "remy": {
+      "file": "briefing-2027-01-01.fr-remy.m4a",
+      "seconds": 90,
+      "size": 667038,
+      "voice": "fr-FR-Remy:DragonHDLatestNeural"
+     },
+     "sylvie": {
+      "file": "briefing-2027-01-01.fr-sylvie.m4a",
+      "seconds": 94,
+      "size": 696451,
+      "voice": "fr-CA-Sylvie:DragonHDLatestNeural"
+     },
+     "gerard": {
+      "file": "briefing-2027-01-01.fr-gerard.m4a",
+      "seconds": 98,
+      "size": 690275,
+      "voice": "fr-BE-GerardNeural"
+     }
+    }
    }
   },
   {
